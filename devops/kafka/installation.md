@@ -21,7 +21,7 @@ rm kafka_2.13-4.3.0.tgz
 
 ```cmd
 KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"
-``
+```
 ```cmd
 bin/kafka-storage.sh format --standalone -t $KAFKA_CLUSTER_ID -c config/server.properties
 ```
