@@ -29,7 +29,7 @@ bin/kafka-storage.sh format --standalone -t $KAFKA_CLUSTER_ID -c config/server.p
 ## Start Server
 
 ```cmd
-nohup bin/kafka-server-start.sh config/server.properties > ~/server.log 2>&1 &
+nohup bin/kafka-server-start.sh config/server.properties > ./server.log 2>&1 &
 ```
 
 ## Stop Server
