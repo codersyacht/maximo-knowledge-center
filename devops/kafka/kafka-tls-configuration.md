@@ -17,7 +17,11 @@ sudo sh -c 'cat /home/kafka/kafka/ssl/kafka-cert.key /home/kafka/kafka/ssl/kafka
 ```cmd
 sudo chmod 600 /home/kafka/kafka/ssl/kafka-cert.key /home/kafka/kafka/ssl/kafka-keystore.pem
 ```
-
+```cmd
+sudo chown -R kafka:kafka /home/kafka/kafka/ssl
+chmod 700 /home/kafka/kafka/ssl
+chmod 600 /home/kafka/kafka/ssl/*
+```
 
 ## Configure server.properties
 
