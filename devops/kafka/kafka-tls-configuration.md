@@ -4,6 +4,10 @@
 
 ## Create Certificate
 
+``cmd
+mkdir ssl
+```
+
 ```cmd
 sudo openssl req -newkey rsa:2048 -new -x509 -days 3650 -nodes -subj '/C=IN/ST=KA/L=BL/O=Personal/OU=Personal/emailAddress=md.jawahar@ibm.com/CN=ghost.dev.fyre.ibm.com' -addext 'subjectAltName=DNS:ghost.dev.fyre.ibm.com,DNS:localhost,IP:127.0.0.1' -out /home/kafka/kafka/ssl/kafka-cert.crt -keyout /home/kafka/kafka/ssl/kafka-cert.key
 ```
