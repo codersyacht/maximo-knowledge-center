@@ -1,5 +1,6 @@
 {
-   "api":{
+   "api":
+   {
       "name":"Create Map Manager",
       "url":"/maximo/oslc/os/mxapimapmanager",
       "method":"POST"
