@@ -61,21 +61,21 @@ Create a new Map Manager with the following configuration.
 |Enable map?|Enable|
 |MAF map component?|Enable|
 
-Add sites, example:
+**Sites**
 
 | Property       |  Value    |
 |--------------|---------------|
 |Ste|Bedford|
 |Zoom Level|15|
 
-Map Provider Options
+**Map Provider Options**
 
 | Property       |  Value    |
 |--------------|---------------|
 |Geocode service URL|https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer|
 |Route service URL|https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World|
 
-Map Services
+**Map Services**
 
 | Property       |  Value    |
 |--------------|---------------|
