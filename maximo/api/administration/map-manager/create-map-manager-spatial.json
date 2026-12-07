@@ -1,1 +1,32 @@
-
+{
+   "api":{
+      "name":"Create Map Manager",
+      "url":"/maximo/oslc/os/mxapimapmanager",
+      "method":"POST"
+   },
+   "payload":
+    {
+      {
+         "spi:mapname":"1006",
+         "spi:active":true,
+         "spi:mapprovider":"SPATIAL",
+         "spi:lengthunit":"MILES",
+         "spi:carbonmap":true,
+         "spi:activelinearlayer":true,
+         "spi:plussshowdebugmessages":true,
+         "spi:plussautolocatelabeltextsize":10,
+         "spi:optcleanup":30,
+         "spi:spatialgeocode":"https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+         "spi:spatialroute":"https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+         "spi:plussgeomservurl":"https://sampleserver6.arcgisonline.com/arcgis/rest/services/Utilities/Geometry/GeometryServer",
+         "spi:plussprintservice":"https://sampleserver6.arcgisonline.com/arcgis/rest/services/Utilities/PrintingTools/GPServer",
+         "spi:spatialdistancematrix":"https://route.arcgis.com/arcgis/rest/services/World/OriginDestinationCostMatrix/NAServer/OriginDestinationCostMatrix_World/solveODCostMatrix",
+         "spi:mapsites":[
+            {
+               "spi:siteid":"BEDFORD",
+               "spi:zoomlevel":15.0
+            }
+         ]
+      }
+   }
+}
