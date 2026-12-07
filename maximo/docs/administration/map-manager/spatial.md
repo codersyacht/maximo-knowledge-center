@@ -59,7 +59,7 @@ Create a new Map Manager with the following configuration.
 |--------------|---------------|
 |Map|Spatial|
 |Description|Spatial|
-|Map Provider Name|Spatial|
+|Map Provider Name|Maximo Spatial|
 |Length and Distance Unit|Miles|
 |Optimization Cleanup|30|
 |Enable map?|Enable|
