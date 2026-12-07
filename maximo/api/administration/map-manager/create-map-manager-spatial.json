@@ -7,7 +7,6 @@
    },
    "payload":
     {
-      {
          "spi:mapname":"1006",
          "spi:active":true,
          "spi:mapprovider":"SPATIAL",
@@ -22,12 +21,12 @@
          "spi:plussgeomservurl":"https://sampleserver6.arcgisonline.com/arcgis/rest/services/Utilities/Geometry/GeometryServer",
          "spi:plussprintservice":"https://sampleserver6.arcgisonline.com/arcgis/rest/services/Utilities/PrintingTools/GPServer",
          "spi:spatialdistancematrix":"https://route.arcgis.com/arcgis/rest/services/World/OriginDestinationCostMatrix/NAServer/OriginDestinationCostMatrix_World/solveODCostMatrix",
-         "spi:mapsites":[
+         "spi:mapsites":
+          [
             {
                "spi:siteid":"BEDFORD",
                "spi:zoomlevel":15.0
             }
          ]
-      }
-   }
+    } 
 }
