@@ -14,19 +14,8 @@ Create a Map Manager
 
 If Spatial need to run on a standalone Manage instance running on Liberty server, the following steps need to be executed.
 
-- Open the following URL in chrome. https://basemaps.arcgis.com/
-- Click in _View Site Information_.
-- Select _Connection is Secure_ -> _Certificate Details_.
-- Click _Details_ and _Export_.
-- Save as _arcgis.com.pem_.
-- Copy this file to the Liberty server's resources/security/.
-
-```cmd
-admin@ghost:~/apps/wlp/usr/servers/manage/resources/security$ pwd
-/home/admin/apps/wlp/usr/servers/manage/resources/security
-admin@ghost:~/apps/wlp/usr/servers/manage/resources/security$ ls
-arcgis.com.pem  key.p12  ltpa.keys
-admin@ghost:~/apps/wlp/usr/servers/manage/resources/security$
+```
+openssl s_client -showcerts -servername "$H" -connect "$H:443" </dev/null 2>/dev/null | awk '/BEGIN CERTIFICATE/,/END CERTIFICATE/{ if(/BEGIN CERTIFICATE/){a++}; out="arcgis_"a".pem"; print >out}'
 ```
 Take note of the truststore file password. If it is configured as default, the password will be available in the server's server.env.
 
@@ -37,6 +26,18 @@ admin@ghost:~/apps/wlp/usr/servers/manage$ cat server.env
 keystore_password=XZmSvmB9jQXaIc83Ax228mm
 ltpa_keys_password=5gRrmcLXTRyHMK5Uq1hbhqU
 ```
+
+```
+keytool -importcert -noprompt -trustcacerts -alias arcgis_1 -file arcgis_1.pem -keystore key.p12 -storetype PKCS12 -storepass XZmSvmB9jQXaIc83Ax228mm
+keytool -importcert -noprompt -trustcacerts -alias arcgis_2 -file arcgis_2.pem -keystore key.p12 -storetype PKCS12 -storepass XZmSvmB9jQXaIc83Ax228mm
+keytool -importcert -noprompt -trustcacerts -alias arcgis_3 -file arcgis_3.pem -keystore key.p12 -storetype PKCS12 -storepass XZmSvmB9jQXaIc83Ax228mm
+```
+Check the certificates
+
+```cmd
+keytool -list -v -keystore key.p12 -storetype PKCS12 -storepass XZmSvmB9jQXaIc83Ax228mm | grep -E "Alias name:|Entry type:|Owner:|Issuer:|Valid from:"
+```
+
 Navigate to the server's resources/security/, and execute the following command. Pass the keystore/truststore password at prompt.
 
 ```CMD
