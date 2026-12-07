@@ -60,4 +60,27 @@ Create a new Map Manager with the following configuration.
 |Optimization Cleanup|30|
 |Enable map?|Enable|
 |MAF map component?|Enable|
-|||
+
+Add sites, example:
+
+| Property       |  Value    |
+|--------------|---------------|
+|Ste|Bedford|
+|Zoom Level|15|
+
+Map Provider Options
+
+| Property       |  Value    |
+|--------------|---------------|
+|Geocode service URL|https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer|
+|Route service URL|https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World|
+
+Map Services
+
+| Property       |  Value    |
+|--------------|---------------|
+|Name|Basemap|
+|Order|10|
+|URL|https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer|
+|Visible|Enable|
+
