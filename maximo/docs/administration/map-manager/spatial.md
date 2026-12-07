@@ -53,3 +53,15 @@ B --> C[Create Map Manager]
 
 ## Execution Steps
 
+Create a new Map Manager with the following configuration.
+
+| Property       |  Value    |
+|--------------|---------------|
+|Map|Spatial|
+|Description|Spatial|
+|Map Provider Name|Spatial|
+|Length and Distance Unit|Miles|
+|Optimization Cleanup|30|
+|Enable map?|Enable|
+|MAF map component?|Enable|
+|||
