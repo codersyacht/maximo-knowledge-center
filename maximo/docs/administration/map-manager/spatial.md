@@ -38,11 +38,6 @@ Check the certificates
 keytool -list -v -keystore key.p12 -storetype PKCS12 -storepass XZmSvmB9jQXaIc83Ax228mm | grep -E "Alias name:|Entry type:|Owner:|Issuer:|Valid from:"
 ```
 
-Navigate to the server's resources/security/, and execute the following command. Pass the keystore/truststore password at prompt.
-
-```CMD
-keytool -importcert -alias arcgis.com -file arcgis.com.pem -keystore key.p12 -storetype PKCS12
-```
 
 ## Process Diagram
 
