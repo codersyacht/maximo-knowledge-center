@@ -84,3 +84,17 @@ Create a new Map Manager with the following configuration.
 |URL|https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer|
 |Visible|Enable|
 
+**Map Tips**
+
+Ensure the following objects:
+
+|Object|
+|------|
+|AMCREW|
+|ASSET|
+|LOCATIONS|
+|SERVICEADDRESS|
+|SR|
+|WEATHERALERTIMPACT|
+|WOACTIVITY|
+|WORKORDER|
