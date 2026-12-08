@@ -10,7 +10,7 @@ Create a Map Manager
 
 | Action       |  Reference    |
 |--------------|---------------|
-|Provide full access to the following object resources: <br> - MXMAPMAN <br> - MXAPIMAPMANAGER <br> - MXAPIMESSAGE <br> - MAXMESSAGES| [here](https://github.com/codersyacht/maximo-knowledge-center/blob/main/maximo/integration/object-structures/access.md)|
+|Provide full access to the following object resources: <br> - MXMAPMAN <br> - MXAPIMAPMANAGER <br> - MXAPIMESSAGE <br> - MAXMESSAGES| [here](/maximo/docs/integration/object-structures/access.md)|
 
 If Spatial need to run on a standalone Manage instance running on Liberty server, the following steps need to be executed.
 
