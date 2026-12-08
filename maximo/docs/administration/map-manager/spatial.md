@@ -98,3 +98,28 @@ Ensure the following objects:
 |WEATHERALERTIMPACT|
 |WOACTIVITY|
 |WORKORDER|
+
+**Menu Items**
+
+|Menu ITem|Dialog Identifier|Data Source relationship|
+|--|--|--|
+|Asset Details|astdetails|ASSET|
+|Drill Down|drilldown|ASSET|
+|Assign Work Order|wo_assign_resource||
+|View Work Details|wopms_byasset|ASSET|
+
+**Services**
+
+|Property|Value|
+|---|---|
+|Geometry Service URL|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Utilities/Geometry/GeometryServer|
+|Print and Export Service|https://sampleserver6.arcgisonline.com/arcgis/rest/services/Utilities/PrintingTools/GPServer|
+|Spatial Route Matrix Direct Request - Distance matrix service URL - Job Request |https://logistics.arcgis.com/arcgis/rest/services/World/OriginDestinationCostMatrix/GPServer/GenerateOriginDestinationCostMatrix|
+
+**Application**
+
+|Application|Description|
+|ASSET|ASSET|
+|SR|Service Request|
+|WOTRACK|Work Order|
+
