@@ -49,6 +49,8 @@ B --> C[Create Map Manager]
 
 ## Execution Steps
 
+Note: API to create a Spatial Map Manager is available [here](/maximo.api/administration/create-map-manager-spatial.json). If API is used to create the configuration, ensure to manually execute the Map Services section.
+
 Create a new Map Manager with the following configuration.
 
 | Property       |  Value    |
@@ -119,6 +121,7 @@ Ensure the following objects:
 **Application**
 
 |Application|Description|
+|--|--|
 |ASSET|ASSET|
 |SR|Service Request|
 |WOTRACK|Work Order|
