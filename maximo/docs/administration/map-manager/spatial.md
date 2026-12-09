@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Create a Map Manager
+Create a Spatial Map Manager.
 
 ## Prerequisite
 
@@ -12,8 +12,9 @@ Create a Map Manager
 |--------------|---------------|
 |Provide full access to the following object resources: <br> - MXMAPMAN <br> - MXAPIMAPMANAGER <br> - MXAPIMESSAGE <br> - MAXMESSAGES| [here](/maximo/docs/integration/object-structures/access.md)|
 
-If Spatial need to run on a standalone Manage instance running on Liberty server, the following steps need to be executed.
+If Spatial needs to run on a standalone Manage instance running on Liberty server, the following steps need to be executed to import the arcgis certificates. If it is hosted in Openshift the certificates would be present by default.
 
+**Importing arcgis certificate into Liberty Server.**
 ```
 openssl s_client -showcerts -servername "$H" -connect "$H:443" </dev/null 2>/dev/null | awk '/BEGIN CERTIFICATE/,/END CERTIFICATE/{ if(/BEGIN CERTIFICATE/){a++}; out="arcgis_"a".pem"; print >out}'
 ```
@@ -126,3 +127,6 @@ Ensure the following objects:
 |SR|Service Request|
 |WOTRACK|Work Order|
 
+## Success Criterla
+
+Open Map in Service Address. Plot the location and save.
