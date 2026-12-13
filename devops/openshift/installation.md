@@ -37,7 +37,8 @@ Due to a recently observed issue in using the latest CRC, recommending to use CR
 Execute the following command from /home/admin/apps/ocp.
 
 ```CMD
-wget -O  crc-linux-amd64.tar.xz https://developers.redhat.com/content-gateway/file/pub/openshift-v4/clients/crc/2.54.0/crc-linux-amd64.tar.xz
+wget -O crc-linux-amd64.tar.xz $(printf "https://%s.%s/pub/openshift-v4/clients/crc/2.54.0/crc-linux-amd64.tar.xz" "mirror" "openshift.com")
+
 ```
 
 **Download Latest version of CRC.**
