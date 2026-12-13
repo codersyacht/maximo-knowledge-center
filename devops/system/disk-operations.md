@@ -24,47 +24,55 @@ tmpfs                6.3G     0  6.3G   0% /run/user/0
 ### Increase Disk Space
 
 ```CMD
-fdisk /dev/vda
-```
-```CMD
-n (new partition)
-```
-```CMD
-enter (primary default)
-```
-```CMD
-enter (new partition number default)
-```
-```CMD
-enter (first sector default)
-```
-```CMD
-enter (last sector default)
-```
-```CMD
-t (partition type)
-```
-```CMD
-enter (new partition number default)
-```
-```CMD
-8e (linux lvm)
-```
-```CMD
-w (write and quit)
-```
-```CMD
 lsblk (now we should see new /dev/vda3)
 ```
 ```CMD
-sudo pvcreate /dev/vda3
+NAME          MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+vda           252:0    0  250G  0 disk 
+├─vda1        252:1    0    1M  0 part 
+├─vda2        252:2    0    2G  0 part /boot
+└─vda3        252:3    0  248G  0 part 
+  ├─rhel-root 253:0    0  246G  0 lvm  /
+  └─rhel-swap 253:1    0    2G  0 lvm  [SWAP]
+```
+after adding disk
+
+```CMD
+root@phantom:~# lsblk
+NAME          MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+vda           252:0    0  250G  0 disk 
+├─vda1        252:1    0    1M  0 part 
+├─vda2        252:2    0    2G  0 part /boot
+└─vda3        252:3    0  248G  0 part 
+  ├─rhel-root 253:0    0  246G  0 lvm  /
+  └─rhel-swap 253:1    0    2G  0 lvm  [SWAP]
+vdb           252:16   0  750G  0 disk
+```
+
+```CMD
+sudo pvcreate /dev/vdb
 ```
 ```CMD
-sudo vgextend /dev/mapper/rhel /dev/vda3
+sudo vgextend rhel /dev/vdb
 ```
 ```CMD
-sudo lvextend -l +100%FREE /dev/mapper/rhel-root
+sudo lvextend -r -l +100%FREE /dev/rhel/root
 ```
 ```CMD
-sudo xfs_growfs /
+root@phantom:~# df -h /
+Filesystem             Size  Used Avail Use% Mounted on
+/dev/mapper/rhel-root  996G   23G  974G   3% /
 ```
+```CMD
+root@phantom:~# lsblk
+NAME          MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+vda           252:0    0  250G  0 disk 
+├─vda1        252:1    0    1M  0 part 
+├─vda2        252:2    0    2G  0 part /boot
+└─vda3        252:3    0  248G  0 part 
+  ├─rhel-root 253:0    0  996G  0 lvm  /
+  └─rhel-swap 253:1    0    2G  0 lvm  [SWAP]
+vdb           252:16   0  750G  0 disk 
+└─rhel-root   253:0    0  996G  0 lvm  /
+```
+
