@@ -205,6 +205,16 @@ Use the 'oc' command line interface:
 ```CMD
 crc status
 ```
+
+If the status shows degraded, execute the following command:
+
+```cmd
+ssh -i ~/.crc/machines/crc/id_ed25519 -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null core@192.168.130.11 \
+  'grep -q "^local=/apps-crc.testing/" /etc/dnsmasq.d/crc-dnsmasq.conf || echo "local=/apps-crc.testing/" | sudo tee -a /etc/dnsmasq.d/crc-dnsmasq.conf; sudo systemctl restart dnsmasq'
+```
+
+wait for 2 minutes and check the status again. It should show:
+
 ```
 CRC VM:          Running
 OpenShift:       Starting (v4.18.2)
