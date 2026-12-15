@@ -28,21 +28,6 @@ Two files are required to install OpenShift local.
 
 ## Download crc-linux-amd64.tar.xz
 
-**Note:**
-
-Due to a recently observed issue in using the latest CRC, recommending to use CRC version 2.54.0. In the latest CRC version Operators are not displayed in the UI under catalog though the catalogs are loaded and operators can be installed. CRC git issue has been raised.
-
-**Download CRC 2.54.0.**
-
-Execute the following command from /home/admin/apps/ocp.
-
-```CMD
-wget -O crc-linux-amd64.tar.xz $(printf "https://%s.%s/pub/openshift-v4/clients/crc/2.54.0/crc-linux-amd64.tar.xz" "mirror" "openshift.com")
-
-```
-
-**Download Latest version of CRC.**
-
 Execute the following command from /home/admin/apps/ocp.
 
 ```CMD
