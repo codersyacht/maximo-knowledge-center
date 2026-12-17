@@ -7,7 +7,6 @@
 ```CMD
 hostname
 ```
-**Note:** Replace codehub1.fyre.ibm.com with appropriate hostname in the instruction below.
 
 **Make PEM containig a public key certificate and its associated private key**
 
