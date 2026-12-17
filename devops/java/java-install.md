@@ -11,8 +11,16 @@ Setup directory /home/admin/apps (This is subjective to the user and environment
 cd /home/admin/apps
 ```
 
+**IBM JDK**
+
 ```CMD
 wget -O java.tgz https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25.0.3.0/ibm-semeru-certified-jdk_x64_linux_25.0.3.0.tar.gz
+```
+
+**Oracle JDK**
+
+```CMD
+wget -O java.tgz https://download.oracle.com/java/27/latest/jdk-27_linux-aarch64_bin.tar.gz
 ```
 
 ```CMD
