@@ -15,26 +15,21 @@ Follow the instruction [here](/devops/system/ssl-setup.md) to create the followi
 
 ## Configure server.properties
 
-```prop
-listeners=SASL_SSL://:9092,CONTROLLER://:9093
-advertised.listeners=SASL_SSL://ghost.dev.fyre.ibm.com:9092,CONTROLLER://localhost:9093
-inter.broker.listener.name=SASL_SSL
+```cmd
+cd /home/kafka/apps/kafka/config
 ```
 
 ```prop
-ssl.keystore.location=/home/kafka/kafka/ssl/kafka.server.keystore.jks
-ssl.keystore.password=password
-ssl.key.password=password
-ssl.truststore.location=/home/kafka/kafka/ssl/kafka.truststore.jks
-ssl.truststore.password=password
-ssl.enabled.protocols=TLSv1.2ssl.protocol=TLSv1.2
+listeners=SASL_SSL://:9092,CONTROLLER://:9093
+inter.broker.listener.name=SASL_SSL
+advertised.listeners=SASL_SSL://ghost.dev.fyre.ibm.com:9092,CONTROLLER://localhost:9093
 ```
 
 ```prop
 ssl.keystore.type=PEM
-ssl.keystore.location=/home/kafka/kafka/ssl/kafka-keystore.pem
+ssl.keystore.location=/home/kafka/apps/kafka/ssl/kafka.pem
 ssl.truststore.type=PEM
-ssl.truststore.location=/home/kafka/kafka/ssl/kafka-cert.crt
+ssl.truststore.location=/home/kafka/apps/kafka/ssl/kafka.crt
 ssl.enabled.protocols=TLSv1.2
 ssl.protocol=TLSv1.2
 ```
