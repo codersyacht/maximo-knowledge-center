@@ -19,6 +19,9 @@ rm kafka_2.13-4.3.0.tgz
 
 ## Generating Kafka Cluster ID
 
+```
+cd /home/kafka/apps/kafka
+```
 ```cmd
 KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"
 ```
