@@ -4,7 +4,7 @@
 
 ## Create Certificate
 
-Follow the instruction [here](maximo-knowledge-center/blob/main/devops/system/ssl-setup.md) to create the following files under _/home/kafka/apps/kafka/ssl_ :
+Follow the instruction [here](/devops/system/ssl-setup.md) to create the following files under _/home/kafka/apps/kafka/ssl_ :
 
 |File|Name|
 |----|----|
