@@ -33,7 +33,7 @@ ssl.truststore.location=/home/kafka/apps/kafka/ssl/kafka.crt
 ssl.enabled.protocols=TLSv1.2
 ssl.protocol=TLSv1.2
 ```
-Create Client Property file.
+## Configure client.properties
 
 ```cmd
 vi /home/kafka/apps/kafka/config/client.properties
