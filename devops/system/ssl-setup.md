@@ -30,6 +30,10 @@ sudo cat <private-key>.key <certificaate-name>.crt > mongodb.pem
 ```CMD
 keytool -import -trustcacerts -keystore <truststore-name>.jks -storepass password -noprompt -file <certificate>.crt -alias <alias-name>
 ```
+Check if certificate is added.
+```cmd
+keytool -list -v -keystore kafka.jks -storepass password
+```
 
 ### Change Owner
 
