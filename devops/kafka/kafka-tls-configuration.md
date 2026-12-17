@@ -33,3 +33,19 @@ ssl.truststore.location=/home/kafka/apps/kafka/ssl/kafka.crt
 ssl.enabled.protocols=TLSv1.2
 ssl.protocol=TLSv1.2
 ```
+Create Client Property file.
+
+```cmd
+vi /home/kafka/apps/kafka/config/client.properties
+```
+
+Add the following content and save.
+
+```prop
+security.protocol=SASL_SSL
+sasl.mechanism=PLAIN
+sasl.jaas.config=org.apache.kafka.common.security.plain.PlainLoginModule required username="admin" password="LabMachine4Training!";
+ssl.truststore.location=/home/kafka/apps/kafka/ssl/kafka.jks
+ssl.truststore.password=password
+ssl.truststore.type=JKS
+```
