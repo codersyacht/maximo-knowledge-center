@@ -5,7 +5,10 @@
 ## Create Certificate
 
 ```cmd
-mkdir ssl
+mkdir -p /home/kafka/apps/kafka/ssl
+```
+```cmd
+cd /home/kafka/apps/kafka/ssl
 ```
 
 ```cmd
