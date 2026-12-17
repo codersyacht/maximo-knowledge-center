@@ -20,7 +20,7 @@ wget -O java.tgz https://github.com/ibmruntimes/semeru25-certified-binaries/rele
 **Oracle JDK**
 
 ```CMD
-wget -O java.tgz https://download.oracle.com/java/27/latest/jdk-27_linux-aarch64_bin.tar.gz
+wget -O java.tgz https://download.oracle.com/java/27/latest/jdk-27_linux-x64_bin.tar.gz
 ```
 
 ```CMD
