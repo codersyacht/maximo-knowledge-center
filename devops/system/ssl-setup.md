@@ -11,19 +11,19 @@ hostname
 
 **Make PEM containig a public key certificate and its associated private key**
 
+Navigate to the folder where the certificate is to be created.
+
+Replace the hostname ghost.dev.fyre.ibm.com with the right hostname. 
+Replace md.jawahar@ibm.com with a valid email id.
+Replace <certificaate-name> and <private-key> with an appropriate name.
+
+sudo openssl req -newkey rsa:2048 -new -x509 -days 3650 -nodes -subj '/C=IN/ST=KA/L=BL/O=Personal/OU=Personal/emailAddress=md.jawahar@ibm.com/CN=ghost.dev.fyre.ibm.com' -addext 'subjectAltName=DNS:ghost.dev.fyre.ibm.com,DNS:localhost,IP:127.0.0.1' -out <certificaate-name>.crt -keyout <private-key>.key
+
+Merge both the key file and certificate into a single PEM file.
 
 ```CMD
-sudo openssl req -newkey rsa:2048 -new -x509 -days 3650 -nodes -subj '/C=IN/ST=KA/L=BL/O=Personal/OU=Personal/emailAddress=md.jawahar@ibm.com/CN=codehub1.fyre.ibm.com' -out mongodb-cert.crt -keyout mongodb-cert.key
+sudo cat <private-key>.key <certificaate-name>.crt > mongodb.pem
 ```
-
-```CMD
-sudo cat mongodb-cert.key mongodb-cert.crt > mongodb.pem
-```
-
-```CMD
-sudo cp mongodb-cert.crt mongodb-ca.crt
-```
-
 
 **Create Truststore and and certificate for accessibility from Java code**
 ```CMD
