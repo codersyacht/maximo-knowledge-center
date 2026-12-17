@@ -4,7 +4,7 @@
 
 ## Create Certificate
 
-``cmd
+```cmd
 mkdir ssl
 ```
 
