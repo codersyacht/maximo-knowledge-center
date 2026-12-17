@@ -4,27 +4,14 @@
 
 ## Create Certificate
 
-```cmd
-mkdir -p /home/kafka/apps/kafka/ssl
-```
-```cmd
-cd /home/kafka/apps/kafka/ssl
-```
+Follow the instruction [here](maximo-knowledge-center/blob/main/devops/system/ssl-setup.md) to create the following files under _/home/kafka/apps/kafka/ssl_ :
 
-```cmd
-sudo openssl req -newkey rsa:2048 -new -x509 -days 3650 -nodes -subj '/C=IN/ST=KA/L=BL/O=Personal/OU=Personal/emailAddress=md.jawahar@ibm.com/CN=ghost.dev.fyre.ibm.com' -addext 'subjectAltName=DNS:ghost.dev.fyre.ibm.com,DNS:localhost,IP:127.0.0.1' -out /home/kafka/kafka/ssl/kafka-cert.crt -keyout /home/kafka/kafka/ssl/kafka-cert.key
-```
-```cmd
-sudo sh -c 'cat /home/kafka/kafka/ssl/kafka-cert.key /home/kafka/kafka/ssl/kafka-cert.crt > /home/kafka/kafka/ssl/kafka-keystore.pem'
-```
-```cmd
-sudo chmod 600 /home/kafka/kafka/ssl/kafka-cert.key /home/kafka/kafka/ssl/kafka-keystore.pem
-```
-```cmd
-sudo chown -R kafka:kafka /home/kafka/kafka/ssl
-chmod 700 /home/kafka/kafka/ssl
-chmod 600 /home/kafka/kafka/ssl/*
-```
+|File|Name|
+|----|----|
+|Private key|kafka.key|
+|Certificate|kafka.crt|
+|PEM|kafka.pem|
+|Truststore|kafka.jks|
 
 ## Configure server.properties
 
