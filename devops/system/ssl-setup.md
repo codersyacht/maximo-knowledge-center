@@ -28,7 +28,7 @@ sudo cat <private-key>.key <certificaate-name>.crt > mongodb.pem
 
 **Create Truststore and and certificate for accessibility from Java code**
 ```CMD
-keytool -import -trustcacerts -keystore mongo-truststore.jks -storepass password -noprompt -file mongodb-cert.crt -alias mongodb-cert
+keytool -import -trustcacerts -keystore <truststore-name>.jks -storepass password -noprompt -file <certificate>.crt -alias <alias-name>
 ```
 
 ### Change Owner
@@ -37,5 +37,5 @@ keytool -import -trustcacerts -keystore mongo-truststore.jks -storepass password
 sudo chmod 777 ./*
 ```
 ```CMD
-sudo chown mongo:mongo ./*
+sudo chown <user>:<user> ./*
 ```
